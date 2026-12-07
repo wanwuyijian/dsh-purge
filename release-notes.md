@@ -1,3 +1,8 @@
+# 1.7.28
+
+- 历史发行包仍可回滚与升级：新增 `LEGACY_REPOSITORIES`，`validateArchive()` 同时接受 `kingcharleslzy-ai/dsh-purge` 与 `YuJunZhiXue/dsh-purge` 来源，fork 前的 `1.6.x` / `1.7.x` 包不再被判为身份不符；新包仍须写本仓库 slug。
+- 升级保护正则按 `REPOSITORY + LEGACY_REPOSITORIES` 生成，profile 里残留的上游 `releases/download/...` 依赖同样改写为 `file:` 并保留禁用状态。
+
 # 1.7.27
 
 - 发布源改为 `wanwuyijian/dsh-purge`：`lib/community.js` 的 `REPOSITORY`、`lib/update-net.js` 的 `SOURCE_REPO`、`package.json` 的 `repository/homepage/bugs/dsh.install`、面板里的仓库与发行链接、安装脚本与 CI 全部指向本仓库，更新检查不再访问已失效的上游。
