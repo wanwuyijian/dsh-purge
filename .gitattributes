@@ -1,0 +1,9 @@
+# 仓库统一用 LF 存储，避免 Windows 工作区把 CRLF 带进提交
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.tgz binary
+*.zip binary
