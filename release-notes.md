@@ -1,3 +1,10 @@
+# 1.7.27
+
+- 发布源改为 `wanwuyijian/dsh-purge`：`lib/community.js` 的 `REPOSITORY`、`lib/update-net.js` 的 `SOURCE_REPO`、`package.json` 的 `repository/homepage/bugs/dsh.install`、面板里的仓库与发行链接、安装脚本与 CI 全部指向本仓库，更新检查不再访问已失效的上游。
+- 升级保护正则同步：profile 里旧的 `releases/latest/download/...` 与 `releases/download/vX.Y.Z/...` 依赖仍被识别为发行来源，升级时照旧改写为 `file:` 并保留禁用状态。
+- 宿主兼容表补 `0.2.2-rc.5`：`QUALIFIED_HOST_VERSIONS` 与 `dsh.compatibility.dshReleases` 均标为 compatible，`selfcheck` 不再把本机宿主标成未验证。
+- 面板包按 1.7.27 重新构建，`npm run check:client` 与源一致。
+
 # 1.7.26
 
 - 仅思考响应（reasoning-only）不再被当成"任务完成"：新增 `lib/continue-retry.js`，按 finish 原因判定是否需要续跑（#347）。
